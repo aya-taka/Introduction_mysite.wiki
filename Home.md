@@ -9,5 +9,10 @@
 
 * [開発環境](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/開発環境)
 * [バージョン情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バージョン情報)
-* [ライセンス](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/ライセンス)
+
+## ライセンス
+
+Copyright (c) 2016 Takaaki Hayashizaki
+
+This software is released under the MIT License, see LICENSE.
 

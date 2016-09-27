@@ -10,6 +10,10 @@
 * [開発環境](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/開発環境)
 * [バージョン情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バージョン情報)
 
+
+* [Q&A](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/Q&A)
+* [バグ情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バグ情報)
+
 ## ライセンス
 
 Copyright (c) 2016 Takaaki Hayashizaki

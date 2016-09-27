@@ -5,11 +5,14 @@
 * [特徴と機能](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/特徴と機能)
 * [使い方](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/使い方)
 
+
 ### 開発者向け情報
 
 * [開発環境](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/開発環境)
 * [バージョン情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バージョン情報)
 
+
+### その他
 
 * [Q&A](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/Q&A)
 * [バグ情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バグ情報)

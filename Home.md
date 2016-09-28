@@ -16,6 +16,7 @@
 
 * [Q&A](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/Q&A)
 * [エラー対処の履歴](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/エラー対処の履歴)
+* [バリデーション関連](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バリデーション関連)
 
 ## ライセンス
 

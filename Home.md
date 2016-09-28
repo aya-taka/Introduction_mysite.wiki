@@ -15,7 +15,7 @@
 ### その他
 
 * [Q&A](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/Q&A)
-* [バグ情報](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バグ情報)
+* [エラー対処の履歴](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/エラー対処の履歴)
 
 ## ライセンス
 

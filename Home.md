@@ -19,7 +19,7 @@
 * [バリデーション関連](https://github.com/hayashizakitakaaki/Introduction_mysite/wiki/バリデーション関連)
 
 ## ライセンス
-
+### ソフトウェアのライセンス
 Copyright (c) 2016 Takaaki Hayashizaki
 
 This software is released under the MIT License, see LICENSE.
